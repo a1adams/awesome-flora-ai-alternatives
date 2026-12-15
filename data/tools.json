@@ -263,6 +263,46 @@
         "latestReleaseDate": "2026-12-15",
         "checkedAt": "2026-12-15"
       }
+    },
+    {
+      "n": 8,
+      "name": "Intangible",
+      "tagline": "build the shot once in 3D, then render it across supported image and video models",
+      "homepage": "https://www.intangible.ai",
+      "docs": "https://help.intangible.ai/intangible-mcp-agents/intangible-mcp-agents",
+      "pricing": "https://www.intangible.ai/pricing",
+      "claudeConnection": "First-party hosted MCP (Streamable HTTP, OAuth)",
+      "restApi": false,
+      "modelSupport": "Third-party image and video models (Google, OpenAI, ByteDance, Kling, Luma, Runway and others), rendered from a 3D scene",
+      "freeTier": "yes",
+      "repo": null,
+      "note": "Agent (MCP) access needs an Explorer, Business or Enterprise plan; the Free plan does not include it. Explorer and Business start with a free trial.",
+      "quickstart": [
+        {
+          "label": "Add the hosted MCP server to Claude Code, then approve access on the Intangible page:",
+          "lang": "bash",
+          "code": "claude mcp add --transport http --scope user intangible https://mcp.intangible.ai/mcp"
+        },
+        {
+          "label": "In Claude, ChatGPT, Gemini, Grok or Perplexity, add the same URL as a custom connector:",
+          "lang": "text",
+          "code": "https://mcp.intangible.ai/mcp"
+        }
+      ],
+      "capabilities": {
+        "modelBreadth": true,
+        "nodeCanvas": false,
+        "assembly": true,
+        "batch": true,
+        "costVisibility": false
+      },
+      "live": {
+        "stars": null,
+        "lastPush": null,
+        "latestRelease": null,
+        "latestReleaseDate": null,
+        "checkedAt": null
+      }
     }
   ]
 }
