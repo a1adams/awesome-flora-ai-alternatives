@@ -11,6 +11,7 @@ A maintained dataset of **flora ai alternative** options: what each one connects
 5. **LTX Studio** - storyboard-to-shot production suite
 6. **Higgsfield** - short-form video dashboard with camera motion presets
 7. **ComfyUI** - open-source, self-hosted node editor
+8. **Intangible** - build the shot once in 3D, then render it across supported image and video models
 
 The tables below are generated from [`data/tools.json`](data/tools.json). Star counts and release tags are fetched live from the GitHub API by [`scripts/update.js`](scripts/update.js), which a weekly GitHub Action runs and commits only when something changed.
 
@@ -32,6 +33,7 @@ Maintained by [a1adams](https://github.com/a1adams). Corrections are welcome, se
   - [LTX Studio](#5-ltx-studio)
   - [Higgsfield](#6-higgsfield)
   - [ComfyUI](#7-comfyui)
+  - [Intangible](#8-intangible)
 - [Which one fits your video work](#which-one-fits-your-video-work)
 - [FAQ](#faq)
 - [How this list is maintained](#how-this-list-is-maintained)
@@ -52,6 +54,7 @@ One row per tool, one column per thing people actually check before committing. 
 | **[LTX Studio](#5-ltx-studio)** | No first-party MCP server documented | n/a | n/a | Lightricks’ own video models inside a storyboard-first editor | n/a | n/a |
 | **[Higgsfield](#6-higgsfield)** | First-party hosted MCP connector, plus an official CLI | No | [check](https://higgsfield.ai/pricing) | 40+ models per the official CLI README | [pricing](https://higgsfield.ai/pricing) | [higgsfield-ai/cli](https://github.com/higgsfield-ai/cli), 737 ★, v1.2.3 |
 | **[ComfyUI](#7-comfyui)** | No first-party MCP server, community servers wrap a local instance | Yes | Yes | Any checkpoint, LoRA or custom node you install locally | n/a | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), 151,346 ★, v0.49.0 |
+| **[Intangible](#8-intangible)** | First-party hosted MCP (Streamable HTTP, OAuth) | No | Yes | Third-party image and video models (Google, OpenAI, ByteDance, Kling, Luma, Runway and others), rendered from a 3D scene | [pricing](https://www.intangible.ai/pricing) | n/a |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores
@@ -63,6 +66,7 @@ The score counts the documented capabilities a tool has, out of the checks liste
 |------|---|---|---|---|---|-------|
 | **[Wireflow](#1-wireflow)** | ✅ | ✅ | ✅ | ✅ | ✅ | **5/5** |
 | **[ComfyUI](#7-comfyui)** | ✅ | ✅ | n/a | ✅ | ❌ | **3/5** |
+| **[Intangible](#8-intangible)** | ✅ | ❌ | ✅ | ✅ | ❌ | **3/5** |
 | **[Flora AI](#2-flora-ai)** | ✅ | ✅ | ❌ | ❌ | ❌ | **2/5** |
 | **[Krea AI](#4-krea-ai)** | ✅ | ✅ | ❌ | ❌ | ❌ | **2/5** |
 | **[LTX Studio](#5-ltx-studio)** | ✅ | ❌ | ✅ | ❌ | ❌ | **2/5** |
@@ -211,6 +215,27 @@ pip install comfy-cli
 comfy install
 ```
 
+### 8. Intangible
+
+*build the shot once in 3D, then render it across supported image and video models*
+
+- **What it is:** an AI studio where agents turn a brief into a shot list, build and animate a 3D set, and render each shot to images and video through third-party models. The scene sits between your references and your outputs, so a revision changes the scene and the shots render from it again, and you can take over any step by hand.
+- **Limits:** the canvas lays a project out as cards in groups rather than a wired node graph; no editing timeline for titles, transitions or sound (export joins a scene's shots in order); no live multiplayer editing; imported 3D models come in as geometry with their textures removed; the Generate button does not quote a price for images; no public REST API, and agent access over MCP needs an Explorer plan or above.
+- **Note:** The Free plan includes credits to try the product but not agent access; Explorer and Business start with a free trial.
+- **Links:**
+  - [Homepage](https://www.intangible.ai)
+  - [Docs](https://help.intangible.ai/intangible-mcp-agents/intangible-mcp-agents)
+  - [Pricing](https://www.intangible.ai/pricing)
+
+Add the hosted MCP server to Claude Code, then approve access on the Intangible page:
+```bash
+claude mcp add --transport http --scope user intangible https://mcp.intangible.ai/mcp
+```
+In Claude, ChatGPT, Gemini, Grok or Perplexity, add the same URL as a custom connector.
+```text
+https://mcp.intangible.ai/mcp
+```
+
 ## Which one fits your video work
 
 - **If you need generation and assembly in one canvas with cost visibility** → [Wireflow](https://www.wireflow.ai/features/video-assembly-api)
@@ -220,6 +245,7 @@ comfy install
 - **If you need a storyboard broken into consistent shots** → LTX Studio
 - **If you need fast vertical clips with camera motion** → Higgsfield
 - **If you already run GPUs and want total control** → ComfyUI
+- **If you want to build the scene in 3D once and render every shot from it** → Intangible
 
 ---
 
