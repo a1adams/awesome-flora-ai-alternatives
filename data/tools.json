@@ -1,7 +1,7 @@
 {
   "keyword": "flora ai alternative",
   "title": "Best Flora AI Alternatives for Video Creators (2026)",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "modelBreadth",
@@ -133,7 +133,7 @@
         "lastPush": "2026-09-30T20:47:09Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -222,11 +222,11 @@
         "costVisibility": false
       },
       "live": {
-        "stars": 732,
+        "stars": 737,
         "lastPush": "2026-10-22T12:48:32Z",
         "latestRelease": "v1.2.3",
         "latestReleaseDate": "2026-10-22",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -257,11 +257,11 @@
         "costVisibility": false
       },
       "live": {
-        "stars": 149362,
-        "lastPush": "2026-11-30T19:09:50Z",
-        "latestRelease": "v0.46.0",
-        "latestReleaseDate": "2026-11-18",
-        "checkedAt": "2026-11-30"
+        "stars": 151346,
+        "lastPush": "2026-12-15T01:36:20Z",
+        "latestRelease": "v0.49.0",
+        "latestReleaseDate": "2026-12-15",
+        "checkedAt": "2026-12-15"
       }
     }
   ]
